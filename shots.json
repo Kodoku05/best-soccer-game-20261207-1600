@@ -1,0 +1,6 @@
+[
+ {"file":"1-cover.jpg","url":"?shot=cover&seed=1","seed":1},
+ {"file":"2-goal.jpg","url":"?shot=goal&seed=1","seed":1},
+ {"file":"3-title.jpg","url":"?shot=title&seed=1","seed":1},
+ {"file":"4-fulltime.jpg","url":"?shot=fulltime&seed=1","seed":1}
+]
